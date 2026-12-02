@@ -78,3 +78,18 @@ figcaption { font-size: .9rem; color: var(--color-muted); margin-top: .6rem; lin
 .task-list > li > p { margin: 0 0 .35rem; font-weight: 600; }
 .task-details { margin: 0; padding-left: 1.25rem; color: var(--color-muted); }
 .task-details li { margin-bottom: .3rem; }
+
+/* Paper prototype: components photo and vertical YouTube Short at the same height */
+.paper-layout { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-bottom: 1.5rem; --media-h: 560px; }
+.paper-layout figure { margin: 0; align-items: center; text-align: center; }
+.paper-layout img { height: var(--media-h); width: auto; max-width: 100%; object-fit: contain; }
+.embed-vertical { position: relative; height: var(--media-h); aspect-ratio: 9 / 16; }
+.embed-vertical iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: var(--radius); }
+.paper-layout figcaption { max-width: 32ch; }
+@media (max-width: 700px) {
+  .paper-layout { --media-h: auto; }
+  .paper-layout img { height: auto; }
+  .embed-vertical { height: auto; width: min(100%, 320px); }
+}
+.primary-tasks { margin: 0 0 1.5rem; padding-left: 1.25rem; }
+.primary-tasks li { margin-bottom: .5rem; }
