@@ -78,34 +78,85 @@
     </section>
     <section id="heuristic">
       <h2>Heuristic Evaluation</h2>
+      <p>Conducted in class with another team using Nielsen&rsquo;s Heuristics Evaluation Workbook.</p>
+      <div class="table-wrap">
+      <table>
+        <thead><tr><th>Heuristics</th><th>Issues/Violations</th><th>Recommendations</th><th>Revision Plans</th></tr></thead>
+        <tbody>
+          <tr><td>1. Visibility of System Status</td><td>No loading screens and system feedback</td><td>Add the "in between" screens</td><td>Add meaningful feedback screens when doing certain things</td></tr>
+          <tr><td>2. Match Between System and the Real World</td><td>Filtering (also in Heuristic 6) has stars that don’t align with real-world mental models for selection/default</td><td>Choose a new more realistic UI element for representing default selection</td><td>Planning to revise the current star icons into a “default” small text to represent the system more clearly</td></tr>
+          <tr><td>3. User Control and Freedom</td><td>No opportunity for undoing deleted events</td><td>Possible new button to address this issue</td><td>Planning to add a deleted notification at the bottom of the UI with option to “undo” deletion. This pop-up will only be available for a short duration</td></tr>
+          <tr><td>6. Recognition Rather Than Recall</td><td>UI filter element doesn’t match current filter options in other apps</td><td>Change the filter icon/selection to a more recognizable option based on other applications.</td><td>Remove the current star icon, and change selection method to a highlight view, as shown in other applications.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="table-note">No issues recorded for: 4. Consistency and Standards, 5. Error Prevention, 7. Flexibility and Efficiency of Use, 8. Aesthetic and Minimalist Design, 9. Help User Recognize, Diagnose, and Recover from Errors, 10. Help and Documentation.</p>
       <div class="todo">
-        <p class="todo-label">TODO: Heuristic evaluation summary</p>
-        <ul>
-          <li>Method</li>
-          <li>Evaluators</li>
-          <li>Findings</li>
-        </ul>
+        <p class="todo-label">TODO: Heuristic evaluation takeaways</p>
+        <ul><li>A sentence or two on what the evaluation revealed and what you changed</li></ul>
       </div>
     </section>
     <section id="testing-1">
       <h2>Usability Testing: Round 1</h2>
+      <p>Paper prototype, after the heuristic evaluation.</p>
+      <h3>Method</h3>
+      <p><strong>Goals &amp; Assumptions:</strong> Our goal for this milestone is to determine if users can successfully complete our primary tasks for our project's paper prototype without confusion. We assume that users should be able to navigate the menu, locate filtering controls, edit event information, and add a new event. We want to also ensure that the interface provides enough information for users to understand where they are in the system without assistance.</p>
+      <p><strong>User Profile:</strong> Our target users are college students who manage multiple responsibilities and use multiple systems to do so.</p>
+      <p><strong>Establishing Questions:</strong></p>
+      <ul>
+        <li>What applications do you currently use to manage your responsibilities?</li>
+        <li>How often do you use these management tools?</li>
+        <li>Do you currently manage responsibilities across multiple systems?</li>
+      </ul>
+      <ul>
+        <li><strong>Task 1:</strong> Participant receives a notification about an upcoming swim meet. They open the event in the application, navigate to filtering controls, select the swim team calendar, and see when swim events occur.</li>
+        <li><strong>Task 2:</strong> Participant receives a text from mom that lets them know that an event's time has changed. They should be able to use the interface to edit the event information to the correct time. The user should then be prompted to create a new event. They are expected to be able to create this event through the interface.</li>
+      </ul>
+      <h3>Participants</h3>
+      <p>Three participants. Session recordings: <a href="https://youtu.be/00p1XAn7F6U" target="_blank" rel="noopener">User 1</a> &middot; <a href="https://youtu.be/vzEy_qvaijM" target="_blank" rel="noopener">User 2</a> &middot; <a href="https://youtu.be/ebgXw8UVzGA" target="_blank" rel="noopener">User 3</a></p>
+      <h3>Findings</h3>
       <div class="todo">
-        <p class="todo-label">TODO: Round 1</p>
-        <ul>
-          <li>Methods</li>
-          <li>Participants</li>
-          <li>Findings</li>
-        </ul>
+        <p class="todo-label">TODO: Round 1 findings summary</p>
+        <ul><li>Summarize the main problems the three sessions showed</li></ul>
       </div>
+      <details>
+        <summary>Full Round 1 findings table</summary>
+        <div class="table-wrap">
+        <table>
+          <thead><tr><th>User #</th><th>Task</th><th>Success Areas</th><th>Problem Areas</th><th>Revision Plans</th></tr></thead>
+          <tbody>
+          <tr><td>1</td><td>Filtering events</td><td>Navigation of UI was smooth and swift. User was successfully able to identify filter event days.</td><td>User misunderstood “Event 1” as “Swim Meet”</td><td>Clearer communication when giving instructions</td></tr>
+          <tr><td>1</td><td>Editing Event time</td><td>After the initial hurtle of filtering, user interaction was intuitive and task was successfully completed.</td><td>Misunderstanding of menu selection to navigate to priority view.</td><td>Better indicator for UI element to indicate an edit.</td></tr>
+          <tr><td>1</td><td>Creating Event</td><td>User navigated UI correctly to create event</td><td>Not applicable</td><td>Not applicable</td></tr>
+          <tr><td>2</td><td>Filtering events</td><td>User was able to identify and filter by swim events. Was able to identify on calendar swim events take place.</td><td>Unable to identify filter option at start</td><td>Better indicator for the selection menu</td></tr>
+          <tr><td>2</td><td>Edit Event Time</td><td>When Event 1 was found, modification of time was completed</td><td>User tried to edit swim meet notification, instead of trying to navigate to event 1.</td><td>User Error</td></tr>
+          <tr><td>2</td><td>Create event time</td><td>Once + button was found, creation of event was successful.</td><td>User tried to click on current event, instead of creating new one</td><td>User Error</td></tr>
+          <tr><td>3</td><td>Filtering Events</td><td>User correctly recognized all key steps to filter swim events after initial hurdle.</td><td>Misunderstanding of menu selection to filter options.</td><td>Better indicator for UI element to indicate a menu.</td></tr>
+          <tr><td>3</td><td>Editing Event Time</td><td>User correctly recognized all key steps to edit an event after initial hurdle on navigation menu.</td><td>User misunderstood “Event 1” as “Swim Meet”, user tried to select calendar. Took a hint to navigate between screens.</td><td>Clearer communication when giving instructions</td></tr>
+          <tr><td>3</td><td>Creating Event</td><td>User navigated UI correctly to create event</td><td>Not applicable</td><td>Not applicable</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </details>
     </section>
     <section id="testing-2">
       <h2>Usability Testing: Round 2</h2>
+      <h3>Method</h3>
+      <p><strong>Goals &amp; Assumptions:</strong> Our goal for this milestone is to determine if users can now complete both of our main tasks using our revised digital prototype after our changes made from Milestone 3b. We now assume that users should be able to easily identify the navigation menu and filtering controls, filter the calendar to view swim-related events, recognize the Edit control, modify an event's time, save the change, and create a new event using the + button.</p>
+      <p><strong>Target User Profile:</strong> Students who are occupied with numerous different schedules and have prior use with different calendar/productivity-based applications.</p>
+      <ul>
+        <li><strong>Introductory Question 1:</strong> What calendar or applications do you currently use to manage your multiple responsibilities?</li>
+        <li><strong>Introductory Question 2:</strong> How often would you say you use each of these applications?</li>
+        <li><strong>Task 1:</strong> Navigate the application in an appropriate manner to filter by swim events.</li>
+        <li><strong>Task 2:</strong> Navigate the application to edit an existing, upcoming event based on mother’s text message notification.</li>
+      </ul>
+      <h3>Participants</h3>
+      <p>Three participants. Session recordings: <a href="https://youtu.be/J7EKDQP0ZlI" target="_blank" rel="noopener">User 1</a> &middot; <a href="https://youtu.be/aYK-QMASqWc" target="_blank" rel="noopener">User 2</a> &middot; <a href="https://youtu.be/kivujZen77I" target="_blank" rel="noopener">User 3</a></p>
+      <h3>Findings</h3>
       <div class="todo">
-        <p class="todo-label">TODO: Round 2</p>
+        <p class="todo-label">TODO: Round 2 findings</p>
         <ul>
-          <li>Methods</li>
-          <li>Participants</li>
-          <li>Findings</li>
+          <li>Summarize what the three sessions showed (Milestone 3c "User Task Completion Review")</li>
         </ul>
       </div>
     </section>
