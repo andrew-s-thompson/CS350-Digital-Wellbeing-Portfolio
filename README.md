@@ -1,4 +1,4 @@
-# CS 350 Digital Wellbeing Project Portfolio
+# 1CAL: CS 350 Digital Wellbeing Project Portfolio
 
 Project portfolio site for CS 350 Milestone 5, served with GitHub Pages.
 
@@ -30,7 +30,7 @@ assets/docs/        Optional PDFs or other supporting files
 ## How to fill it in
 - Every yellow **TODO** box lists what that section needs, taken from the assignment. Replace each box with your content, then delete it.
 - Gray dashed boxes are image placeholders. Each HTML comment shows the expected path (for example `assets/images/research/evidence-1.png`). Drop your image there and uncomment the `<img>` tag.
-- Search the repo for `TODO` and `PROJECT TITLE` to find everything left to do.
+- Search the repo for `TODO` to find everything left to do.
 - Remove the placeholder CSS block in `style.css` before submitting.
 - `reflection.html` and `team.html` each have three member blocks, one per team member.
 

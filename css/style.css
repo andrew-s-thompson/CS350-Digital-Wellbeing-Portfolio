@@ -123,3 +123,8 @@ details[open] summary { margin-bottom: .5rem; }
 .stat { background: var(--color-surface); border-radius: var(--radius); padding: 1rem; text-align: center; }
 .stat-num { display: block; font-size: 2rem; font-weight: 700; color: var(--color-accent); }
 .stat-label { font-size: .9rem; color: var(--color-muted); }
+
+/* Project details list */
+.details-list { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.5rem; margin: 1rem 0; }
+.details-list dt { font-weight: 700; }
+.details-list dd { margin: 0; }
