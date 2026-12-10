@@ -1,82 +1,113 @@
 # 1CAL: CS 350 Digital Wellbeing Project Portfolio
 
-Project portfolio site for CS 350 Milestone 5, served with GitHub Pages.
+Project portfolio site for CS-350-01 Milestone 5 (Fall 2026), built as a plain HTML/CSS site and hosted on GitHub Pages.
 
-**Live site:** TODO: `https://<username>.github.io/CS350-Digital-Wellbeing-Portfolio/`
+**Team:** Andrew Thompson, Michael Pruett, Spencer Lenahan
 
-## Turning on GitHub Pages
-1. On GitHub, open **Settings → Pages**.
-2. Under **Build and deployment**, set Source to **Deploy from a branch**, Branch to `main`, and folder to `/ (root)`.
-3. Save. The site goes live at the URL above within a minute or two.
+**Live site (once Pages is on):** https://andrew-s-thompson.github.io/CS350-Digital-Wellbeing-Portfolio/
 
-The site is plain HTML and CSS, so there is no build step. `.nojekyll` tells GitHub Pages to serve the files as they are.
+---
 
-## Structure
+## 1. Setting up GitHub Pages
+
+Only the repository owner (Andrew) or a collaborator with **Admin** access can change these settings.
+
+1. Commit and push everything to the `main` branch (see section 2).
+2. On GitHub, open the repository and go to **Settings → Pages** (left sidebar, under "Code and automation").
+3. Under **Build and deployment**:
+   - **Source:** Deploy from a branch
+   - **Branch:** `main`, folder `/ (root)`
+4. Click **Save**.
+5. Wait 1–2 minutes, then refresh the Pages settings screen. It will show "Your site is live at…" with the URL above.
+6. Open the live site and check:
+   - Every nav link works on every page.
+   - The **YouTube embeds** play (paper prototype demo on Prototyping & Iteration, walkthrough on Final Design). They show "Error 153" when the HTML file is opened straight from your computer. That's expected, and they should play on the live site.
+   - The **Figma prototype** loads on Final Design. If it asks you to log in or says you don't have access, open the Figma file → **Share** → set access to **Anyone with the link can view**.
+
+The repo includes an empty `.nojekyll` file so GitHub Pages serves the files as-is, with no Jekyll build step. Don't delete it.
+
+Every push to `main` updates the live site within a minute or two.
+
+## 2. Making and pushing changes
+
+The local copy lives in `Documents/GitHub/CS350-Digital-Wellbeing-Portfolio`.
+
+**GitHub Desktop:** open the repo, review the changed files, write a commit message, click **Commit to main**, then **Push origin**.
+
+**Command line:**
 ```
-index.html          1. Overview (title, tagline, names, summary, hero, navigation)
+git pull
+git add .
+git commit -m "Describe your change"
+git push
+```
+
+Always `git pull` (or **Fetch/Pull** in GitHub Desktop) before you start editing, so you don't overwrite a teammate's work.
+
+To preview locally, just double-click any `.html` file to open it in a browser. YouTube embeds won't play locally (see above).
+
+## 3. How the site is organized
+
+```
+index.html          1. Overview (title, tagline, hero, summary, project details)   ✅ done
 research.html       2. Problem & Research
-exploration.html    3. Design Exploration (ideation, six tasks, three sketches, storyboards)
-prototyping.html    4. Prototyping & Iteration (paper prototype, HE, 2 test rounds, 3+ before/after, insight)
-final-design.html   5. Final Design (Figma embed, walkthrough video, annotated screens)
+exploration.html    3. Design Exploration
+prototyping.html    4. Prototyping & Iteration
+final-design.html   5. Final Design
 reflection.html     6. Reflection (team + one per member)
-team.html           7. Team page + AI use statement
-css/style.css       Shared styles (colors and fonts are set at the top)
-js/main.js          Optional draft word-count helper
-assets/images/<section>/   Images for each page (filenames already used in the HTML)
-assets/video/       Video files, if you host any (YouTube/Vimeo embeds are usually better; GitHub caps files at 100 MB)
-assets/docs/        Optional PDFs or other supporting files
+team.html           7. Team + AI use statement
+css/style.css       All styling (colors and fonts are set at the top in :root)
+js/main.js          Drafting helper: shows a word count under each reflection
+assets/images/<section>/   Images for each page
+.nojekyll           Tells GitHub Pages not to run Jekyll (keep it)
 ```
 
-## How to fill it in
-- Every yellow **TODO** box lists what that section needs, taken from the assignment. Replace each box with your content, then delete it.
-- Gray dashed boxes are image placeholders. Each HTML comment shows the expected path (for example `assets/images/research/evidence-1.png`). Drop your image there and uncomment the `<img>` tag.
-- Search the repo for `TODO` to find everything left to do.
-- Remove the placeholder CSS block in `style.css` before submitting.
-- `reflection.html` and `team.html` each have three member blocks, one per team member.
+**Editing content:**
+- Remaining work is marked with yellow **TODO** boxes (`<div class="todo">…</div>`). Replace the whole box with your content.
+- Write content as normal paragraphs: `<p>Your text here.</p>`
+- To add an image, put the file in the right `assets/images/<section>/` folder and use `<img src="assets/images/<section>/file.jpg" alt="Short description">`.
+- Quickest way to find what's left: search the project for `TODO`.
 
-## Rubric checklist (100 pts)
-**Overview (8)**
-- [ ] Title, tagline, team names, course, semester
-- [ ] Summary of 150–250 words: problem, solution, team contributions
-- [ ] Hero image or teaser
-- [ ] Navigation reaches every section
+## 4. Tasks left
 
-**Problem & Research (12)**
-- [ ] Problem and why it matters for digital wellbeing
-- [ ] Positive aspects of existing practices to keep
-- [ ] Participants, methods, what you learned
-- [ ] Key findings and at least two themes, tied to the chosen tasks
-- [ ] Selected evidence (quotes, notes, photos), not a pasted report
+### Problem & Research (`research.html`)
+- [ ] **What we learned:** your own summary of what the interviews and survey taught you (under Design Research)
+- [ ] **How the themes shaped your tasks:** connect the three themes to the two primary tasks (under Key Findings & Themes)
+- [ ] *(Optional)* **More evidence:** photos, notes, or other quotes (under Selected Evidence). Delete the box if not used.
 
-**Design Exploration (10)**
-- [ ] Selected ideation outputs
-- [ ] Six tasks
-- [ ] Three initial sketches
-- [ ] Rationale for the direction and two primary tasks, and why you dropped the others
-- [ ] Storyboards with captions
+### Design Exploration (`exploration.html`)
+- [ ] **Chosen Direction & Primary Tasks rationale:** why you chose this direction and the two primary tasks, and why you didn't pursue the others. Milestone 2e's "Explanation" has the raw material, but write it fresh. The rubric penalizes pasted reports.
 
-**Prototyping & Iteration (20)**
-- [ ] Paper prototype: major components and both primary tasks
-- [ ] Heuristic evaluation summary
-- [ ] Usability test round 1 (methods, participants, findings)
-- [ ] Usability test round 2 (methods, participants, findings)
-- [ ] At least 3 before/after comparisons (issue, evidence, change)
-- [ ] At least 1 higher-level insight that led to a larger revision
+### Prototyping & Iteration (`prototyping.html`)
+- [ ] **Heuristic evaluation takeaways:** 1–2 sentences under the table
+- [ ] **Round 1 findings summary:** a short summary above the expandable findings table
+- [ ] **Round 2 findings:** a short summary of Milestone 3c's "User Task Completion Review" (main issue: the edited time didn't update after saving, and the Save button hitbox was misaligned)
+- [ ] **Higher-level insight:** at least one insight that led to a larger revision. Strong candidate: menu discoverability problems led to the always-visible 3-tab Calendar/Weekly/Priority switcher (Milestone 3c).
 
-**Final Design (15)**
-- [ ] Interactive Figma prototype, embedded or linked
-- [ ] Walkthrough video (2–4 min, scenario-based, both primary tasks)
-- [ ] Annotated screenshots: design decisions and how they support digital wellbeing
+### Final Design (`final-design.html`)
+- [ ] **Annotations for Task 1 screens:** design decisions + how they support digital wellbeing
+- [ ] **Annotations for Task 2 screens:** same
+- [ ] Confirm the Figma embed and walkthrough video work on the live site
 
-**Reflection (20)**
-- [ ] Team reflection (300–500 words): learnings, process, how the design changed, future work
-- [ ] Individual reflection per member (300–500 words, named): contributions, surprise, what you would change, HCD lessons, future application
+### Reflection (`reflection.html`)
+- [ ] **Team reflection** (300–500 words): what you learned about designing for digital wellbeing, what worked and what didn't, how the design changed, future work
+- [ ] **Andrew's individual reflection** (300–500 words)
+- [ ] **Michael's individual reflection** (300–500 words)
+- [ ] **Spencer's individual reflection** (300–500 words)
 
-**Team & AI Statement (5)**
-- [ ] Name, picture, and role/contributions for every member
-- [ ] AI use statement
+Each individual reflection must cover: your contributions, a moment evidence changed your mind, a decision you'd make differently, what you learned about human-centered design, and how you'll apply it. Use concrete project examples.
 
-**Site Quality (10)**
-- [ ] Live on GitHub Pages with no broken links, images, or embeds
-- [ ] Consistent, polished layout; concise writing that tells a story
-- [ ] **Do not push changes after the deadline until grades are released**
+### Team (`team.html`)
+- [ ] **Photos for Andrew and Spencer:** save as `assets/images/team/andrew-thompson.jpg` and `assets/images/team/spencer-lenahan.jpg` (square works best), then in each card replace the `<div class="img-placeholder avatar">…</div>` with the `<img>` line in the comment just above it
+- [ ] **Role + contributions** for all three members
+- [ ] **AI use statement:** say whether and how AI tools were used. Note: Claude (Anthropic) was used to set up the site structure and layout and to place milestone material (images and existing text) into the pages; list any other AI use too.
+
+## 5. Before submitting
+
+- [ ] Search for `TODO`. There should be no matches.
+- [ ] Delete the "Placeholders" block in `css/style.css` (marked with a comment), since nothing uses it anymore
+- [ ] Optional: remove the word-count helper. Delete `js/main.js` and the `<script src="js/main.js"></script>` line from each page.
+- [ ] Optional: delete the empty `.gitkeep` files in `assets/` (they only kept the empty folders in Git)
+- [ ] Click through every page on the **live** site: no broken links, images, or embeds
+- [ ] Submit the live URL
+- [ ] **Do not push any changes after the deadline until grades are released.** The rubric requires the site to stay unchanged.
