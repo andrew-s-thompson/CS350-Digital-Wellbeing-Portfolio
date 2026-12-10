@@ -128,3 +128,18 @@ details[open] summary { margin-bottom: .5rem; }
 .details-list { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.5rem; margin: 1rem 0; }
 .details-list dt { font-weight: 700; }
 .details-list dd { margin: 0; }
+
+/* Overview hero: three phone screens, calendar in front */
+.hero { margin-top: 2rem; }
+.hero-phones { display: flex; justify-content: center; align-items: center; padding: 1.5rem 0 1rem; }
+.hero-phones .phone { height: auto; border-radius: 0; filter: drop-shadow(0 10px 24px rgba(0,0,0,.18)) drop-shadow(0 0 1px rgba(0,0,0,.35)); }
+.phone-center { width: 34%; max-width: 300px; position: relative; z-index: 2; }
+.phone-side { width: 29%; max-width: 255px; z-index: 1; }
+.phone-side:first-child { margin-right: -5%; }
+.phone-side:last-child { margin-left: -5%; }
+@media (max-width: 600px) {
+  .phone-center { width: 46%; }
+  .phone-side { width: 38%; }
+  .phone-side:first-child { margin-right: -14%; }
+  .phone-side:last-child { margin-left: -14%; }
+}
