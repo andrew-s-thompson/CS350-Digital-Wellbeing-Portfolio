@@ -24,7 +24,7 @@
 
   <main>
     <h1>Prototyping &amp; Iteration</h1>
-    <p class="lead">TODO: one-sentence intro to how the design evolved.</p>
+    <p class="lead">We moved from a paper prototype to a digital one, using a heuristic evaluation and two rounds of usability testing to guide each revision.</p>
 
     <nav class="toc" aria-label="On this page">
       <p>On this page</p>
@@ -56,24 +56,33 @@
         <li><strong>Task 1:</strong> The user should receive system notifications to stay informed about upcoming responsibilities and should be able to filter their calendar to check for related events.</li>
         <li><strong>Task 2:</strong> The user should be able to create or edit responsibilities within the interface and identify which upcoming responsibilities require the most attention through the prioritized display to avoid overlap.</li>
       </ol>
-      <div class="grid-2">
-      <figure class="placeholder-figure">
-        <!-- Replace with: <img src="assets/images/prototyping/paper-task-1.png" alt="Paper prototype: primary task 1"> -->
-        <div class="img-placeholder">assets/images/prototyping/paper-task-1.png</div>
-        <figcaption>TODO: caption</figcaption>
-      </figure>
-      <figure class="placeholder-figure">
-        <!-- Replace with: <img src="assets/images/prototyping/paper-task-2.png" alt="Paper prototype: primary task 2"> -->
-        <div class="img-placeholder">assets/images/prototyping/paper-task-2.png</div>
-        <figcaption>TODO: caption</figcaption>
-      </figure>
-      </div>
-      <div class="todo">
-        <p class="todo-label">TODO: Primary task images</p>
-        <ul>
-          <li>The rubric asks for images of both primary tasks. Add a still image or short sequence of each (for example, screenshots from the video), or remove these slots if the video is enough.</li>
-          <li>Optional: a short description of how each task plays out in the prototype</li>
-        </ul>
+      <div class="paper-tasks">
+        <article class="paper-task">
+          <h3>Task 1: Notifications and filtering</h3>
+          <div class="paper-task-imgs">
+            <figure>
+              <a href="assets/images/prototyping/paper-task1-notification.jpg" target="_blank" rel="noopener"><img src="assets/images/prototyping/paper-task1-notification.jpg" alt="Paper prototype: an Upcoming Swim Meet notification on the phone screen"></a>
+              <figcaption>A notification alerts the user to an upcoming swim meet.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/images/prototyping/paper-task1-filter.jpg" target="_blank" rel="noopener"><img src="assets/images/prototyping/paper-task1-filter.jpg" alt="Paper prototype: filter menu with Swim, School, Blackboard, and Work calendar checkboxes above the event list"></a>
+              <figcaption>The filter menu lets the user show only the swim calendar's events.</figcaption>
+            </figure>
+          </div>
+        </article>
+        <article class="paper-task">
+          <h3>Task 2: Editing and adding events</h3>
+          <div class="paper-task-imgs">
+            <figure>
+              <a href="assets/images/prototyping/paper-task2-edit.jpg" target="_blank" rel="noopener"><img src="assets/images/prototyping/paper-task2-edit.jpg" alt="Paper prototype: priority list with Event 1 opened in an edit card showing name, start, end, calendar, delete, and save"></a>
+              <figcaption>Selecting Event 1 in the priority view opens its details to edit the time.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/images/prototyping/paper-task2-new-event.jpg" target="_blank" rel="noopener"><img src="assets/images/prototyping/paper-task2-new-event.jpg" alt="Paper prototype: New Event card with name, date, start, end, delete, and save over the priority list"></a>
+              <figcaption>The + button opens a New Event form to add a new event.</figcaption>
+            </figure>
+          </div>
+        </article>
       </div>
     </section>
     <section id="heuristic">
@@ -163,65 +172,56 @@
     <section id="before-after">
       <h2>Before &amp; After</h2>
       <article class="before-after">
-        <h3>Change 1: TODO title</h3>
-        <div class="grid-2">
-      <figure class="placeholder-figure">
-        <!-- Replace with: <img src="assets/images/prototyping/before-1.png" alt="Before change 1"> -->
-        <div class="img-placeholder">assets/images/prototyping/before-1.png</div>
-        <figcaption>TODO: caption</figcaption>
-      </figure>
-      <figure class="placeholder-figure">
-        <!-- Replace with: <img src="assets/images/prototyping/after-1.png" alt="After change 1"> -->
-        <div class="img-placeholder">assets/images/prototyping/after-1.png</div>
-        <figcaption>TODO: caption</figcaption>
-      </figure>
+        <h3>Change 1: Filtering and view selection</h3>
+        <div class="ba-pair">
+          <figure>
+            <a href="assets/images/prototyping/before-1.jpg" target="_blank" rel="noopener"><img src="assets/images/prototyping/before-1.jpg" alt="Paper prototype menu with Filter, Calendar, Weekly, and Priority, using stars to mark the default view"></a>
+            <figcaption><strong>Before</strong> &middot; paper prototype</figcaption>
+          </figure>
+          <span class="ba-arrow" aria-hidden="true">&rarr;</span>
+          <figure>
+            <a href="assets/images/prototyping/after-1.png" target="_blank" rel="noopener"><img class="digital" src="assets/images/prototyping/after-1.png" alt="Digital prototype menu popup with Filter, Calendar view marked Default, Weekly view, and Priority view"></a>
+            <figcaption><strong>After</strong> &middot; digital prototype</figcaption>
+          </figure>
         </div>
-        <p><strong>Issue:</strong> TODO</p>
-        <p><strong>Evidence:</strong> TODO</p>
-        <p><strong>Design change:</strong> TODO</p>
+        <p><strong>Issue:</strong> The paper prototype's menu used stars to mark the selected and default view. Stars don't match how familiar calendar apps show selection, and the filter option was hard to recognize.</p>
+        <p><strong>Evidence:</strong> The heuristic evaluation flagged the stars under <em>Match Between System and the Real World</em> and <em>Recognition Rather Than Recall</em>. In usability testing, User 2 couldn't find the filter option at first, and User 3 misunderstood the menu selection for filter options.</p>
+        <p><strong>Design change:</strong> The stars were replaced with a small &ldquo;Default&rdquo; label, and the menu became a clearly labeled popup (Filter, Calendar view, Weekly view, Priority view) behind a familiar hamburger icon, so users can still see where they are. Filtering itself moved to a separate Filter Calendars popup with checkboxes and an Apply button.</p>
       </article>
       <article class="before-after">
-        <h3>Change 2: TODO title</h3>
-        <div class="grid-2">
-      <figure class="placeholder-figure">
-        <!-- Replace with: <img src="assets/images/prototyping/before-2.png" alt="Before change 2"> -->
-        <div class="img-placeholder">assets/images/prototyping/before-2.png</div>
-        <figcaption>TODO: caption</figcaption>
-      </figure>
-      <figure class="placeholder-figure">
-        <!-- Replace with: <img src="assets/images/prototyping/after-2.png" alt="After change 2"> -->
-        <div class="img-placeholder">assets/images/prototyping/after-2.png</div>
-        <figcaption>TODO: caption</figcaption>
-      </figure>
+        <h3>Change 2: Editing an existing event</h3>
+        <div class="ba-pair">
+          <figure>
+            <a href="assets/images/prototyping/before-2.jpg" target="_blank" rel="noopener"><img src="assets/images/prototyping/before-2.jpg" alt="Paper prototype calendar view with Swim Meet and Family Dinner cards and no edit control"></a>
+            <figcaption><strong>Before</strong> &middot; paper prototype</figcaption>
+          </figure>
+          <span class="ba-arrow" aria-hidden="true">&rarr;</span>
+          <figure>
+            <a href="assets/images/prototyping/after-2.png" target="_blank" rel="noopener"><img class="digital" src="assets/images/prototyping/after-2.png" alt="Digital prototype calendar view with an Edit button and pencil icon on each event card"></a>
+            <figcaption><strong>After</strong> &middot; digital prototype</figcaption>
+          </figure>
         </div>
-        <p><strong>Issue:</strong> TODO</p>
-        <p><strong>Evidence:</strong> TODO</p>
-        <p><strong>Design change:</strong> TODO</p>
+        <p><strong>Issue:</strong> Event cards in the paper prototype had no visible way to edit them, so it wasn't clear how to change an existing event.</p>
+        <p><strong>Evidence:</strong> During usability testing, User 2 tried to edit the swim meet notification instead of navigating to Event 1, and User 3 needed a hint to move between screens. The team's revision plan called for a &ldquo;better indicator for UI element to indicate an edit.&rdquo;</p>
+        <p><strong>Design change:</strong> Every event card now has a clearly visible Edit button with a pencil icon. It opens a dedicated event-details screen where the user can change the time and save. Events were also given real names (like &ldquo;Dentist Appointment&rdquo;) instead of &ldquo;Event 1.&rdquo;</p>
       </article>
       <article class="before-after">
-        <h3>Change 3: TODO title</h3>
-        <div class="grid-2">
-      <figure class="placeholder-figure">
-        <!-- Replace with: <img src="assets/images/prototyping/before-3.png" alt="Before change 3"> -->
-        <div class="img-placeholder">assets/images/prototyping/before-3.png</div>
-        <figcaption>TODO: caption</figcaption>
-      </figure>
-      <figure class="placeholder-figure">
-        <!-- Replace with: <img src="assets/images/prototyping/after-3.png" alt="After change 3"> -->
-        <div class="img-placeholder">assets/images/prototyping/after-3.png</div>
-        <figcaption>TODO: caption</figcaption>
-      </figure>
+        <h3>Change 3: Creating a new event</h3>
+        <div class="ba-pair">
+          <figure>
+            <a href="assets/images/prototyping/before-3.jpg" target="_blank" rel="noopener"><img src="assets/images/prototyping/before-3.jpg" alt="Paper prototype priority list with a small plus icon in the bottom corner"></a>
+            <figcaption><strong>Before</strong> &middot; paper prototype</figcaption>
+          </figure>
+          <span class="ba-arrow" aria-hidden="true">&rarr;</span>
+          <figure>
+            <a href="assets/images/prototyping/after-3.png" target="_blank" rel="noopener"><img class="digital" src="assets/images/prototyping/after-3.png" alt="Digital prototype priority view with a large black plus button in the bottom right"></a>
+            <figcaption><strong>After</strong> &middot; digital prototype</figcaption>
+          </figure>
         </div>
-        <p><strong>Issue:</strong> TODO</p>
-        <p><strong>Evidence:</strong> TODO</p>
-        <p><strong>Design change:</strong> TODO</p>
+        <p><strong>Issue:</strong> The paper prototype's &ldquo;+&rdquo; for adding an event was a small, easy-to-miss icon in the corner.</p>
+        <p><strong>Evidence:</strong> During usability testing, User 2 tried to click on a current event instead of creating a new one, and only completed the task once they found the + button.</p>
+        <p><strong>Design change:</strong> The + is now a large, high-contrast button that stays in the bottom-right corner, matching common app conventions. It opens a clearly labeled New Event form for the name, time, date, and calendar.</p>
       </article>
-      <div class="todo">
-        <p class="todo-label">TODO: Before and after</p>
-        <ul>
-          <li>At least three comparisons, each with the issue, the evidence, and the resulting change</li>
-        </ul>
-      </div>
     </section>
     <section id="insight">
       <h2>Higher-Level Insight</h2>
