@@ -6,6 +6,6 @@ document.querySelectorAll("#team-reflection, .reflection").forEach(function (el)
   var words = (text.match(/[A-Za-z0-9'’-]+/g) || []).length;
   var badge = document.createElement("small");
   badge.style.cssText = "display:block;color:#59636e;margin-top:.5rem";
-  badge.textContent = "Draft word count (approx.): " + words;
+  badge.textContent = "Word count (approx.): " + words;
   el.appendChild(badge);
 });
