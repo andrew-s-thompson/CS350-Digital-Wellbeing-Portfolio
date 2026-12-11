@@ -4,47 +4,9 @@ Project portfolio site for CS-350-01 Milestone 5 (Fall 2026), built as a plain H
 
 **Team:** Andrew Thompson, Michael Pruett, Spencer Lenahan
 
-**Live site (once Pages is on):** https://andrew-s-thompson.github.io/CS350-Digital-Wellbeing-Portfolio/
+**Live site:** https://andrew-s-thompson.github.io/CS350-Digital-Wellbeing-Portfolio/
 
 ---
-
-## 1. Setting up GitHub Pages
-
-Only the repository owner (Andrew) or a collaborator with **Admin** access can change these settings.
-
-1. Commit and push everything to the `main` branch (see section 2).
-2. On GitHub, open the repository and go to **Settings → Pages** (left sidebar, under "Code and automation").
-3. Under **Build and deployment**:
-   - **Source:** Deploy from a branch
-   - **Branch:** `main`, folder `/ (root)`
-4. Click **Save**.
-5. Wait 1–2 minutes, then refresh the Pages settings screen. It will show "Your site is live at…" with the URL above.
-6. Open the live site and check:
-   - Every nav link works on every page.
-   - The **YouTube embeds** play (paper prototype demo on Prototyping & Iteration, walkthrough on Final Design). They show "Error 153" when the HTML file is opened straight from your computer. That's expected, and they should play on the live site.
-   - The **Figma prototype** loads on Final Design. If it asks you to log in or says you don't have access, open the Figma file → **Share** → set access to **Anyone with the link can view**.
-
-The repo includes an empty `.nojekyll` file so GitHub Pages serves the files as-is, with no Jekyll build step. Don't delete it.
-
-Every push to `main` updates the live site within a minute or two.
-
-## 2. Making and pushing changes
-
-The local copy lives in `Documents/GitHub/CS350-Digital-Wellbeing-Portfolio`.
-
-**GitHub Desktop:** open the repo, review the changed files, write a commit message, click **Commit to main**, then **Push origin**.
-
-**Command line:**
-```
-git pull
-git add .
-git commit -m "Describe your change"
-git push
-```
-
-Always `git pull` (or **Fetch/Pull** in GitHub Desktop) before you start editing, so you don't overwrite a teammate's work.
-
-To preview locally, just double-click any `.html` file to open it in a browser. YouTube embeds won't play locally (see above).
 
 ## 3. How the site is organized
 
