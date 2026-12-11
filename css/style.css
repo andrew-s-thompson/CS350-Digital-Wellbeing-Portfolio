@@ -159,3 +159,6 @@ details[open] summary { margin-bottom: .5rem; }
 .ba-pair img.digital { border-radius: 0; filter: drop-shadow(0 6px 16px rgba(0,0,0,.15)) drop-shadow(0 0 1px rgba(0,0,0,.35)); }
 .ba-arrow { font-size: 2rem; color: var(--color-muted); }
 @media (max-width: 600px) { .ba-pair img { height: 300px; } .ba-arrow { transform: rotate(90deg); } }
+
+/* Keep linked comparisons clear of the sticky header */
+.before-after { scroll-margin-top: 5rem; }
